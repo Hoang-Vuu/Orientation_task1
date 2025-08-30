@@ -1,4 +1,5 @@
-package PACKAGE_NAME;
+import java.util.LinkedList;
+import java.util.Scanner;
 
 public class Customer2 {
     public static void main(String[] args) {
